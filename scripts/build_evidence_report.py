@@ -157,7 +157,7 @@ def page_header_footer(canvas, doc):
     canvas.line(18 * mm, 15 * mm, width - 18 * mm, 15 * mm)
     canvas.setFont("Helvetica", 7.2)
     canvas.setFillColor(SLATE)
-    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 23 November 2026")
+    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 29 November 2026")
     page_text = f"Page {doc.page}"
     canvas.drawString(width - 18 * mm - stringWidth(page_text, "Helvetica", 7.2), 10 * mm, page_text)
     canvas.restoreState()
@@ -204,7 +204,7 @@ def build():
             ["GitHub Work Identity 2", "Shawal Ahmad - ShawalAhmad97"],
             ["Identity Disclosure", "Both GitHub accounts belong to the same enrolled student."],
             ["Submitted To", "Miss Maham Saleem"],
-            ["Preparation Date", "23 November 2026"],
+            ["Preparation Date", "29 November 2026"],
         ], [47 * mm, 118 * mm], header=False),
         Spacer(1, 8 * mm),
         p("Integration candidate status", "Subhead"),
@@ -222,7 +222,7 @@ def build():
             ["Objective", "Verified implementation"],
             ["Product", "Professional QuickPOS landing page with Header, Hero, Features, Pricing, Contact and Footer."],
             ["Backend behavior", "PHP POST validation, field-specific errors and one-time thank-you flow; no database or email delivery."],
-            ["Project management", "QPOS Scrum project with 32 issues, 17 Done overall and two correctly dated sprints."],
+            ["Project management", "QPOS Scrum project with 33 issues, 18 Done overall and two correctly dated sprints."],
             ["Traceability", "QPOS keys appear in real branches, commits and PRs; QPOS-23 shows linked development activity."],
             ["Quality", "Repository-wide PHP lint, 13 executable validation cases and controlled failed-to-fixed CI evidence."],
             ["Delivery", "Verified integration-candidate ZIP, evidence report, viva notes and explicit remaining gaps."],
@@ -271,18 +271,19 @@ def build():
     # Part B
     story += [
         p("Part B - Jira Agile Project Management", "Section"),
-        p("The following evidence is derived from the authorized Jira connector on 23 November 2026. It is presented as labeled data, not as an invented interface screenshot.", "Callout"),
+        p("The following evidence is derived from the authorized Jira connector on 29 November 2026. It is presented as labeled data, not as an invented interface screenshot.", "Callout"),
         *task("Task 4 - Jira Setup, Epics and Backlog", "PASS",
-              "The real QuickPOS - SPM Jira project (key QPOS) contains 32 issues assigned to Shawal Ahmad. The hierarchy includes the six required functional Epics plus Testing and CI."),
+              "The real QuickPOS - SPM Jira project (key QPOS) contains 33 issues assigned to Shawal Ahmad. The hierarchy includes the six required functional Epics, Testing and CI, and one genuine Bug."),
         styled_table([
             ["Issue type", "Count", "Evidence"],
             ["Epic", "7", "Navigation/Header, Hero, Features, Pricing, Contact, Footer, Testing and CI"],
             ["Story", "15", "User-facing and quality stories with priority, assignee and estimates"],
             ["Task", "5", "Repository, Jira integration, PHP lint, evidence and package work"],
             ["Subtask", "5", "Implementation and verification work below parent items"],
-            ["Total", "32", "QPOS-1 through QPOS-32"],
+            ["Bug", "1", "QPOS-33 genuine preflight security/session defect"],
+            ["Total", "33", "QPOS-1 through QPOS-33"],
         ], [35 * mm, 20 * mm, 110 * mm]),
-        p("Jira UI capture remains outstanding. The isolated browser did not have an authenticated Jira session, so no backlog, Epic, detailed-story or sprint screenshot was substituted or simulated. The connector independently reconfirmed 32 issues on 29 November: 17 Done, 5 In Progress and 10 To Do.", "Callout"),
+        p("Jira UI capture remains outstanding. Chrome was open to ChatGPT rather than an authenticated Jira page, so browser troubleshooting was skipped and no Jira interface was simulated. The connector independently reconfirmed 33 issues: 18 Done, 10 In Progress and 5 To Do.", "Callout"),
         *task("Task 5 - Two Sprints: Planning and Development", "PARTIAL",
               "Exactly two one-week sprints exist with the assignment dates and clear goals. Sprint 1 is active with 6 Done and 3 In Progress; Sprint 2 is future. Neither sprint is prematurely reported complete."),
         styled_table([
@@ -291,7 +292,7 @@ def build():
             ["QPOS Sprint 2", "70 / future", "30 Nov-6 Dec 2026", "Planned with testing, CI and evidence goal"],
         ], [38 * mm, 30 * mm, 35 * mm, 62 * mm]),
         *task("Task 6 - Risk/Bug Tracking, Progress and Retrospectives", "PARTIAL",
-              "The board truthfully shows 17 issues Done overall. QPOS-1, QPOS-2 and QPOS-3 were completed on 29 November; QPOS-26 and QPOS-27 are In Progress. QPOS-14 through QPOS-18 contain genuine pre-sprint implementation and QA comments but remain To Do for real Sprint 2 reverification. No fabricated bug is added. Sprint 1 closing evidence is prepared, but closure and retrospectives remain future until the scheduled sprint end."),
+              "The board truthfully shows 18 Done, 10 In Progress and 5 To Do. Genuine Bug QPOS-33 records the preflight security-header/session-cookie defect and is Done. QPOS-14 through QPOS-18 remain To Do for real Sprint 2 reverification. Sprint 2 verification actions are prepared, but closure and retrospectives remain future until the scheduled sprint ends."),
         PageBreak(),
     ]
 
@@ -377,7 +378,7 @@ def build():
         ["1", "Responsive product UI", "PASS", "Desktop and mobile evidence; multi-width QA complete."],
         ["2", "Six required sections", "PASS", "All sections and CTA/navigation behavior verified."],
         ["3", "PHP validation", "PASS", "Real invalid/valid flows and 13 automated cases."],
-        ["4", "Jira backlog", "PASS", "32 issues with required hierarchy; Jira UI screenshots remain."],
+        ["4", "Jira backlog", "PASS", "33 issues with required hierarchy and genuine Bug QPOS-33; Jira UI screenshots remain."],
         ["5", "Two sprints", "PARTIAL", "Sprint 1 active; Sprint 2 future; close only on real dates."],
         ["6", "Bugs/progress/retros", "PARTIAL", "Complete reports and two retrospectives after sprint closures."],
         ["7", "Repo/README/integration", "PASS", "Public repo and QPOS-23 development link verified."],

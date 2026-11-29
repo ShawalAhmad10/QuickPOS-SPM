@@ -1,6 +1,6 @@
 # Agent Handoff — QuickPOS
 
-**Updated:** 2026-11-29 11:47 PKT
+**Updated:** 2026-11-29 12:26 PKT
 **Stage:** VERIFIED INTEGRATION CANDIDATE; FOUR PRS OPEN; FINAL PACKAGE V2
 **Implementation:** WEBSITE PRESERVED; CANDIDATE TESTED; MAIN UNCHANGED
 **Jira/GitHub actions:** QPOS ACTIVE; SPRINT 1 ACTIVE; ALL PR CHECKS GREEN
@@ -138,3 +138,11 @@ Do not overwrite previous entries; append new entries after this heading. Keep s
 - Jira status and issue keys: connector reconfirmed 32 issues: 17 Done, 5 In Progress and 10 To Do. QPOS-1/QPOS-2/QPOS-3 moved To Do → Done at 11:42 PKT on 29 Nov. Sprint 1 (board 35, sprint 69) remains active until 18:00 PKT with QPOS-8–QPOS-13 Done and QPOS-19/QPOS-23/QPOS-24 In Progress. Sprint 2 (sprint 70) remains future for 30 Nov–6 Dec.
 - Open blockers: no documented qualifying course review arrangement and zero submitted PR reviews. Therefore all four merges, post-merge main CI, and the Done transitions for QPOS-19/QPOS-23/QPOS-24 remain blocked. Sprint 1 must not be closed before 18:00 PKT.
 - Next action + owner: after documentary authorization and genuine review, merge #2 → #3 → #4 → #1, verifying main CI after integration. At or after 18:00 PKT, re-read the board, close Sprint 1 truthfully with six completed and any still-incomplete issues carried, then record the Jira report URL and retrospective.
+
+### 2026-11-29 12:26 PKT — Codex — maximum pre-Sprint-2 completion
+- Code/files changed: refreshed current Jira/CI facts across README, PRD, Task 1–16 matrix, evidence checklist/draft, technical audit and both sprint reports; added a story-by-story Sprint 2 verification matrix; updated the existing report builder and generated one refreshed PDF plus one source ZIP candidate. Accepted `public/**` and `src/**` were not changed.
+- Real commands/tests: final tracked PHP lint → PASS 17/17; `php tests/run.php` → PASS 13/13; report-builder syntax and `git diff --check` → PASS; PDF → 13 A4 pages, all rendered and visually inspected with no clipping/overlap; ZIP → 58 entries with every archived file hash matching its workspace source.
+- External actions/URLs: no Jira screenshot was captured because the available Chrome window was on ChatGPT, not authenticated Jira; browser troubleshooting was skipped as instructed. No PR review, merge, sprint transition or LMS action was performed.
+- Jira status and issue keys: connector reconfirmed 33 issues: 18 Done, 10 In Progress and 5 To Do; types are 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and 1 Bug. Genuine Bug QPOS-33 is Done. QPOS-4/QPOS-5/QPOS-6/QPOS-7, QPOS-22 and QPOS-26 are In Progress. Sprint 1 remains active until 18:00 PKT; Sprint 2 remains future for 30 Nov 09:00 PKT to 6 Dec 18:00 PKT.
+- Open blockers: zero submitted PR reviews and no documented permitted course review arrangement; therefore PR merges and post-merge main/Jira completion remain blocked. Both sprint closure reports/retrospectives and LMS receipt are future events.
+- Next action + owner: at or after 29 Nov 18:00 PKT, re-read Jira, close Sprint 1 truthfully and record completed/carried items plus the report/retrospective. At or after 30 Nov 09:00 PKT, start Sprint 2 and execute the prepared verification matrix without redoing implementation.

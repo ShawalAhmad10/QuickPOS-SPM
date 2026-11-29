@@ -1,6 +1,6 @@
 # QuickPOS evidence report — current draft
 
-**Evidence cutoff:** 29 November 2026, 11:47 PKT
+**Evidence cutoff:** 29 November 2026, 12:21 PKT
 **Repository:** https://github.com/ShawalAhmad10/QuickPOS-SPM
 **Jira:** https://shawalahmad97.atlassian.net/jira/software/projects/QPOS
 **Student:** Shawal Ahmad — 22F-3303 — BCS-9C
@@ -29,9 +29,9 @@ The contact form validates required Name/Email/Message fields and email format o
 
 ## Task 4 — Jira backlog — VERIFIED setup
 
-QPOS is a real Scrum project with 32 issues (QPOS-1–QPOS-32): 7 Epics, 15 Stories, 5 Tasks and 5 Subtasks. An authenticated isolated Jira UI session was unavailable, so readable backlog/Epic/two-story and sprint screenshots still remain; no simulated UI was created.
+QPOS is a real Scrum project with 33 issues (QPOS-1–QPOS-33): 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and 1 Bug. Chrome was open to ChatGPT rather than an authenticated Jira page, so browser troubleshooting was skipped and no simulated Jira UI was created.
 
-As of 29 November 2026 at 11:47 PKT, 17 issues are Done, 5 In Progress and 10 To Do. QPOS-1, QPOS-2 and QPOS-3 were completed at 11:42 PKT today; QPOS-26 and QPOS-27 remain In Progress. Sprint 1 contains 6 Done and 3 In Progress. QPOS-14 through QPOS-18 contain factual pre-sprint implementation and QA comments but remain To Do pending real Sprint 2 reverification.
+As of 29 November 2026 at 12:21 PKT, 18 issues are Done, 10 In Progress and 5 To Do. QPOS-33 records the genuine preflight security-header/session-cookie defect and is Done. QPOS-4 through QPOS-7, QPOS-22 and QPOS-26 are now In Progress. Sprint 1 still contains 6 Done and 3 In Progress. QPOS-14 through QPOS-18 remain To Do pending real Sprint 2 reverification.
 
 ## Task 5 — Two sprints — IN PROGRESS
 
@@ -39,7 +39,7 @@ Sprint 1 is active for 23–29 November 2026 and is scheduled to end at 18:00 PK
 
 ## Task 6 — Bugs, reports and retrospectives — PARTIAL
 
-Only genuine issue activity is recorded. Sprint reports and both retrospectives must be completed after the real sprint events.
+Only genuine issue activity is recorded. The Sprint 2 report now maps every story to existing evidence and an exact verification action. Sprint outcomes and both retrospectives remain factual drafts until the real closure events.
 
 # Part C — GitHub collaboration and Jira integration
 
@@ -63,7 +63,7 @@ Solo-project approval is reported by the student. Documentary approval and the q
 
 ## Task 11 — Workflow — PASS
 
-GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Stable main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45043988754. The evidence-refresh commit `effad9b` passed push run `45165538594` and PR run `45165545398`; the report links PR #1's live checks so a later documentation-only commit cannot make a “current run” claim stale.
+GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Stable main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45043988754. Sprint-readiness commit `b64c575` passed push run `46235239803` and PR run `46235242584`; the report also links PR #1's live checks.
 
 ## Task 12 — PHP lint — PASS on open PR
 

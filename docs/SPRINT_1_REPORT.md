@@ -1,7 +1,7 @@
 # Sprint 1 report — QuickPOS
 
 **Dates:** 23–29 November 2026
-**Status at evidence cutoff (29 Nov 2026, 11:47 PKT): ACTIVE — scheduled to end at 18:00 PKT**
+**Status at evidence cutoff (29 Nov 2026, 12:21 PKT): ACTIVE — scheduled to end at 18:00 PKT**
 **Goal:** deliver and evidence the responsive QuickPOS foundation with traceable Jira/GitHub work.
 
 ## Verified current activity
@@ -11,7 +11,7 @@
 - Completed in Sprint 1: QPOS-8, QPOS-9, QPOS-10, QPOS-11, QPOS-12 and QPOS-13.
 - Carry-over candidates if unchanged at closure: QPOS-19, QPOS-23 and QPOS-24. They remain In Progress because their PR work is not merged.
 - QPOS-1, QPOS-2 and QPOS-3 were moved from To Do to Done at 11:42 PKT on 29 Nov. They are project Epics, not part of the 9-issue Sprint 1 commitment.
-- Project totals are 17 Done, 5 In Progress and 10 To Do.
+- Project totals are 18 Done, 10 In Progress and 5 To Do. Genuine Bug QPOS-33 is Done; it is outside the Sprint 1 commitment.
 - Four project PRs remain open, CLEAN/MERGEABLE and green. All have zero submitted reviews; review/merge remains blocked on the permitted course arrangement.
 - Sprint 2 remains future, scheduled for 30 November–6 December 2026.
 

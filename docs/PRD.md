@@ -1,6 +1,6 @@
 # Product Requirements Document — QuickPOS
 
-**Version:** planning baseline 1.0 | **Date:** 22 Nov 2026 | **Status:** proposed, not implemented.  
+**Version:** verified implementation baseline 1.1 | **Date:** 29 Nov 2026 | **Status:** implemented and locally verified; Scrum closure and authorized integration remain.
 **Course:** CS4002 Fundamentals of Software Project Management | **Deadline:** 10 Dec 2026, 23:59 PKT.
 
 ## 1. Problem and outcome

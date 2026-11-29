@@ -2,7 +2,7 @@
 
 **CS4002 Fundamentals of Software Project Management | FAST-NUCES Faisalabad Campus | BCS-9C | Fall 2026**
 
-> **Verified 23 November 2026:** the accepted PHP website is published; `main` is green; Jira project QPOS has 32 issues and Sprint 1 is active. Four genuine PRs are open and green. Approved Solo Project status is student-reported; merges remain pending because the qualifying PR-review arrangement is not evidenced.
+> **Verified 29 November 2026:** the accepted PHP website is published; `main` is green; Jira project QPOS has 33 issues and Sprint 1 remains active until 18:00 PKT. Four genuine PRs are open and green. Approved Solo Project status is student-reported; merges remain pending because the qualifying PR-review arrangement is not evidenced.
 
 The complete tested integration candidate is on `feature/project-documentation`; see `INTEGRATION_CANDIDATE.md`. It is intentionally separate from `main` until qualifying review evidence exists.
 
@@ -41,6 +41,7 @@ The hardened test runner treats PHP warnings/notices as failures and includes ex
 - Stable main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45043988754
 - Controlled failed run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110283311
 - Corrected passing run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110435088
+- Latest PR #1 push/PR runs: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/46235239803 and https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/46235242584
 - PR #1: https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1
 - PR #2 (QPOS-23): https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/2
 - PR #3 (QPOS-19): https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/3
