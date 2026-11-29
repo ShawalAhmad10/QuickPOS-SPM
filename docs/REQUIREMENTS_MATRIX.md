@@ -13,7 +13,7 @@
 | 6. Bugs, reports, retrospectives | 6 | 18 Done, 10 In Progress, 5 To Do; genuine Bug QPOS-33 Done; Sprint 2 verification matrix prepared | **PARTIAL**; Sprint 1 closing evidence is prepared, but closure/report and both completed retros remain future |
 | 7. Repository and Jira integration | 5 | Public repo; QPOS-23 Development shows an open GitHub PR | **VERIFIED linkage**; final merged baseline remains |
 | 8. Jira-keyed branches and commits | 5 | QPOS-23, QPOS-19 and QPOS-24 branches/commits/PRs | **VERIFIED development evidence** |
-| 9. Four PRs and reviews | 7 | Genuine four-PR UI capture, green CI and preserved same-owner technical findings | **BLOCKED**; 0/4 merged, no qualifying approval, readable discussion capture remains |
+| 9. Four PRs and reviews | 7 | Genuine four-PR and readable PR #1 technical-discussion captures, green CI and preserved same-owner findings | **BLOCKED**; 0/4 merged and no qualifying approval |
 | 10. Balanced participation | 3 | Honest single-person disclosure; Approved Solo Project reported by Shawal Ahmad (22F-3303) | **PARTIAL**; documentary approval and qualifying review arrangement are not included |
 | 11. CI workflow and triggers | 4 | `.github/workflows/ci.yml`; main run 45043988754; PR #1 runs 46235239803/46235242584 | **PASS** |
 | 12. PHP syntax checks | 3 | Repository-wide discovery; 17/17 tracked PHP files pass | **PASS on PR #4**; merge to main remains |

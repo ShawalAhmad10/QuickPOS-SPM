@@ -12,7 +12,7 @@
 | 6 | 18 Done, 10 In Progress, 5 To Do; QPOS-33 genuine bug Done; Sprint 2 verification matrix prepared; retrospectives not yet written | PARTIAL |
 | 7 | https://github.com/ShawalAhmad10/QuickPOS-SPM and QPOS-23 open-PR Development linkage | YES |
 | 8 | Jira-keyed PRs #2 QPOS-23, #3 QPOS-19, #4 QPOS-24 | YES |
-| 9 | `docs/evidence/github/four-open-prs.png`; preserved same-owner AI-assisted findings | BLOCKED: no qualifying approval/merge |
+| 9 | `docs/evidence/github/four-open-prs.png`, `pr-1-technical-review-discussion.png`; preserved same-owner findings and resolution | BLOCKED: no qualifying approval/merge |
 | 10 | Approved Solo Project reported by Shawal Ahmad (22F-3303); both GitHub accounts disclosed as the same student | PARTIAL: documentary approval/review arrangement not included |
 | 11 | Workflow, stable main run, captured PR run `45160271783`, latest PR #1 runs `46235239803`/`46235242584`, and live checks | YES |
 | 12 | PR #4 repository-wide discovery and 17/17 lint | YES on open PR |
@@ -31,4 +31,4 @@
 
 ## Final capture still required
 
-Qualifying review/merge records; final main CI; post-merge Jira Development/status evidence; both sprint reports/retrospectives; authenticated Jira backlog/Epic/story/sprint captures; a readable real GitHub review-discussion capture; documentary solo approval if available; LMS receipt. Four genuine GitHub PR/CI captures are already retained. Screenshots must remain readable and traceable to the actual UI and date.
+Qualifying review/merge records; final main CI; post-merge Jira Development/status evidence; both sprint reports/retrospectives; authenticated Jira backlog/Epic/story/sprint captures; documentary solo approval if available; LMS receipt. Five genuine GitHub PR/CI/review captures are retained. Screenshots must remain readable and traceable to the actual UI and date.

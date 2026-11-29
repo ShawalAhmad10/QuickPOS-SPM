@@ -53,7 +53,7 @@ PR #2 uses QPOS-23, PR #3 uses QPOS-19 and PR #4 uses QPOS-24. The original comp
 
 ## Task 9 — PRs and reviews — BLOCKED
 
-PRs #1–#4 are genuine and green. The report now includes a genuine four-PR capture. Same-owner AI-assisted review comments are labeled accurately and do not count as independent approvals. Their public permalink did not render in the isolated headless browser, so a readable review-discussion capture remains. No PR is merged. The prepared order is #2 → #3 → #4 → refreshed #1.
+PRs #1–#4 are genuine and green. The report includes a genuine four-PR capture and a readable public PR #1 discussion capture showing the technical findings, resolution and explicit same-owner/non-approval disclosure. These comments do not count as independent approvals. No PR is merged. The prepared order is #2 → #3 → #4 → refreshed #1.
 
 ## Task 10 — Participation — BLOCKED
 
@@ -92,4 +92,4 @@ Demonstration notes exist; the live evaluation has not occurred.
 1. Documentary solo-project approval if available and the qualifying PR-review arrangement.
 2. Four legitimate reviews and authorized merges, then final main CI/Jira verification.
 3. Real completion of both sprints, reports and retrospectives.
-4. Authenticated Jira UI captures, a readable real GitHub review-discussion capture and the LMS submission receipt.
+4. Authenticated Jira UI captures and the LMS submission receipt.

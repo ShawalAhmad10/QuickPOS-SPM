@@ -30,7 +30,7 @@
 | 6. Bugs/progress/retrospectives | PARTIAL | 18 Done, 10 In Progress, 5 To Do; genuine Bug QPOS-33 Done | Close sprints only on real dates and complete observed reports/retrospectives |
 | 7. Repository/README/integration | PASS | Public repo, README and QPOS-23 development linkage | Preserve after final integration |
 | 8. Jira-keyed branches/commits | PASS | QPOS-19, QPOS-23 and QPOS-24 evidence | Merge through authorized workflow |
-| 9. PRs/reviews | BLOCKED | Genuine four-PR capture and labeled same-owner findings | Capture readable real discussion; obtain qualifying reviews and merge all four |
+| 9. PRs/reviews | BLOCKED | Genuine four-PR and readable PR #1 technical-discussion captures; same-owner findings labeled | Obtain qualifying reviews and merge all four |
 | 10. Participation | PARTIAL | Same-student dual-account disclosure; solo approval reported | Retain documentary approval/review arrangement if available |
 | 11. CI workflow | PASS | Required triggers, Ubuntu and PHP setup | Verify final main after merges |
 | 12. PHP lint | PASS | 17/17 tracked PHP files | Integrate PR #4 and reverify main |
@@ -50,9 +50,8 @@ Prepared authorized merge order: **#2 -> #3 -> #4 -> #1**.
 1. Qualifying PR review arrangement and visible reviews.
 2. Authorized merges followed by final main CI and Jira linkage verification.
 3. Jira backlog/Epic/story/sprint UI screenshots.
-4. Readable real GitHub review-discussion screenshot; PR and Actions UI captures are complete.
-5. Real Sprint 1 and Sprint 2 closure reports and retrospectives.
-6. Documentary solo-project approval if available.
-7. LMS submission receipt and live viva.
+4. Real Sprint 1 and Sprint 2 closure reports and retrospectives.
+5. Documentary solo-project approval if available.
+6. LMS submission receipt and live viva.
 
 This audit is an evidence snapshot, not a grade and not a claim that future events have occurred.
