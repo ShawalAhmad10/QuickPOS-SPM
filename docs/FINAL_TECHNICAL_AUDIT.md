@@ -1,6 +1,6 @@
 # QuickPOS final technical audit
 
-**Audit date:** 23 November 2026 (PKT)
+**Audit date:** 29 November 2026, 11:47 PKT
 **Student:** Shawal Ahmad (22F-3303), BCS-9C
 **Group description:** Approved Solo Project (student-reported; documentary proof not included)
 **Repository:** https://github.com/ShawalAhmad10/QuickPOS-SPM
@@ -13,7 +13,7 @@
 - Accepted website behavior and appearance are preserved.
 - Candidate verification: 17/17 tracked PHP files lint and 13/13 validation tests pass.
 - Jira QPOS contains 32 issues: 7 Epics, 15 Stories, 5 Tasks and 5 Subtasks.
-- QPOS has 14 issues Done, 5 In Progress and 13 To Do overall. Sprint 1 is active with 9 issues (6 Done, 3 In Progress); Sprint 2 is future.
+- QPOS has 17 issues Done, 5 In Progress and 10 To Do overall. Sprint 1 is active with 9 issues (6 Done, 3 In Progress) until 18:00 PKT; Sprint 2 is future.
 - QPOS-23 development linkage is verified. QPOS-19, QPOS-23 and QPOS-24 remain In Progress.
 - PRs #1-#4 are open, mergeable and green. No qualifying review or merge is claimed.
 - Controlled CI evidence is authentic: failed run 45110283311 followed by passing run 45110435088.
@@ -27,7 +27,7 @@
 | 3. PHP validation | PASS | HTTP 422/303 flows and 13 automated cases | Live demonstration |
 | 4. Jira setup/backlog | PASS | QPOS has 32 correctly typed issues | Capture Jira UI screenshots and two detailed stories |
 | 5. Two sprints | PARTIAL | Sprint 1 active; Sprint 2 future with correct dates/goals | Complete both on real dates and retain summaries |
-| 6. Bugs/progress/retrospectives | PARTIAL | 14 issues Done overall; QPOS-32 Done; QPOS-26/QPOS-27 In Progress | Add real bugs only if found; complete reports and retrospectives |
+| 6. Bugs/progress/retrospectives | PARTIAL | 17 issues Done overall; QPOS-1/QPOS-2/QPOS-3 completed 29 Nov; QPOS-26/QPOS-27 In Progress | Add real bugs only if found; close Sprint 1 at/after 18:00 PKT and complete real reports/retrospectives |
 | 7. Repository/README/integration | PASS | Public repo, README and QPOS-23 development linkage | Preserve after final integration |
 | 8. Jira-keyed branches/commits | PASS | QPOS-19, QPOS-23 and QPOS-24 evidence | Merge through authorized workflow |
 | 9. PRs/reviews | BLOCKED | Genuine four-PR capture and labeled same-owner findings | Capture readable real discussion; obtain qualifying reviews and merge all four |

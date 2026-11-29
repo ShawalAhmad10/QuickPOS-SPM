@@ -1,6 +1,6 @@
 # Agent Handoff — QuickPOS
 
-**Updated:** 2026-11-23 10:13 PKT
+**Updated:** 2026-11-29 11:47 PKT
 **Stage:** VERIFIED INTEGRATION CANDIDATE; FOUR PRS OPEN; FINAL PACKAGE V2
 **Implementation:** WEBSITE PRESERVED; CANDIDATE TESTED; MAIN UNCHANGED
 **Jira/GitHub actions:** QPOS ACTIVE; SPRINT 1 ACTIVE; ALL PR CHECKS GREEN
@@ -130,3 +130,11 @@ Do not overwrite previous entries; append new entries after this heading. Keep s
 - Verification: final report is 13 A4 pages; every page and all four embedded captures were rendered and visually inspected after lossless empty-margin crops. Candidate PHP lint passes 17/17, automated validation passes 13/13 and `git diff --check` passes.
 - Publication/CI: evidence commit `effad9b747c54c3980213fd3d4671b9f212f78de` refreshed PR #1. Push run `45165538594` and pull-request run `45165545398` both passed; GitHub reports the PR OPEN and MERGEABLE. The report uses the live PR/checks links for current state while retaining exact run IDs as dated evidence.
 - Integrity: same-owner technical comments remain findings, not independent approvals. No PR merge, Jira transition, sprint closure, retrospective or instructor approval was invented.
+
+### 2026-11-29 11:47 PKT — Codex — final engineering and Sprint 1 readiness audit
+- Code/files changed: refreshed the dated Sprint 1 report, evidence checklist/draft, requirements matrix, technical audit, Sprint 2 status and future report-builder facts. Existing `output/pdf/QuickPOS_Evidence_Report.pdf` and untracked `output/QuickPOS_Source.zip` were preserved and not rebuilt; accepted `public/**` and `src/**` were not changed.
+- Real commands/tests: live PR/API inspection → PRs #1–#4 OPEN, CLEAN/MERGEABLE, two green checks each and zero submitted reviews; ancestry checks → PR #2 head is contained in #3, #3 in #4 and #4 in #1; tracked PHP lint → PASS 17/17; `php tests/run.php` → PASS 13/13; `git diff --check` → PASS before documentation refresh.
+- External actions/URLs: GitHub identity reconfirmed as `ShawalAhmad10`; repository/main reconfirmed at `https://github.com/ShawalAhmad10/QuickPOS-SPM`, main `fe10bd36b1eb77907a222d8f74d9c28b7aad38f5`, passing run `45043988754`. Existing technical comments were re-read and remain same-owner findings, not approvals. No remote write or merge was performed.
+- Jira status and issue keys: connector reconfirmed 32 issues: 17 Done, 5 In Progress and 10 To Do. QPOS-1/QPOS-2/QPOS-3 moved To Do → Done at 11:42 PKT on 29 Nov. Sprint 1 (board 35, sprint 69) remains active until 18:00 PKT with QPOS-8–QPOS-13 Done and QPOS-19/QPOS-23/QPOS-24 In Progress. Sprint 2 (sprint 70) remains future for 30 Nov–6 Dec.
+- Open blockers: no documented qualifying course review arrangement and zero submitted PR reviews. Therefore all four merges, post-merge main CI, and the Done transitions for QPOS-19/QPOS-23/QPOS-24 remain blocked. Sprint 1 must not be closed before 18:00 PKT.
+- Next action + owner: after documentary authorization and genuine review, merge #2 → #3 → #4 → #1, verifying main CI after integration. At or after 18:00 PKT, re-read the board, close Sprint 1 truthfully with six completed and any still-incomplete issues carried, then record the Jira report URL and retrospective.

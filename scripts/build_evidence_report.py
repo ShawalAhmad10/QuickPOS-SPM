@@ -222,7 +222,7 @@ def build():
             ["Objective", "Verified implementation"],
             ["Product", "Professional QuickPOS landing page with Header, Hero, Features, Pricing, Contact and Footer."],
             ["Backend behavior", "PHP POST validation, field-specific errors and one-time thank-you flow; no database or email delivery."],
-            ["Project management", "QPOS Scrum project with 32 issues, 14 Done overall and two correctly dated sprints."],
+            ["Project management", "QPOS Scrum project with 32 issues, 17 Done overall and two correctly dated sprints."],
             ["Traceability", "QPOS keys appear in real branches, commits and PRs; QPOS-23 shows linked development activity."],
             ["Quality", "Repository-wide PHP lint, 13 executable validation cases and controlled failed-to-fixed CI evidence."],
             ["Delivery", "Verified integration-candidate ZIP, evidence report, viva notes and explicit remaining gaps."],
@@ -282,7 +282,7 @@ def build():
             ["Subtask", "5", "Implementation and verification work below parent items"],
             ["Total", "32", "QPOS-1 through QPOS-32"],
         ], [35 * mm, 20 * mm, 110 * mm]),
-        p("Jira UI capture remains outstanding. The isolated browser did not have an authenticated Jira session, so no backlog, Epic, detailed-story or sprint screenshot was substituted or simulated. The connector independently reconfirmed 32 issues: 14 Done, 5 In Progress and 13 To Do.", "Callout"),
+        p("Jira UI capture remains outstanding. The isolated browser did not have an authenticated Jira session, so no backlog, Epic, detailed-story or sprint screenshot was substituted or simulated. The connector independently reconfirmed 32 issues on 29 November: 17 Done, 5 In Progress and 10 To Do.", "Callout"),
         *task("Task 5 - Two Sprints: Planning and Development", "PARTIAL",
               "Exactly two one-week sprints exist with the assignment dates and clear goals. Sprint 1 is active with 6 Done and 3 In Progress; Sprint 2 is future. Neither sprint is prematurely reported complete."),
         styled_table([
@@ -291,7 +291,7 @@ def build():
             ["QPOS Sprint 2", "70 / future", "30 Nov-6 Dec 2026", "Planned with testing, CI and evidence goal"],
         ], [38 * mm, 30 * mm, 35 * mm, 62 * mm]),
         *task("Task 6 - Risk/Bug Tracking, Progress and Retrospectives", "PARTIAL",
-              "The board truthfully shows 14 issues Done overall. QPOS-32 is Done; QPOS-26 and QPOS-27 are In Progress. QPOS-14 through QPOS-18 contain genuine pre-sprint implementation and QA comments but remain To Do for real Sprint 2 reverification. No fabricated bug is added. Sprint reports, closure evidence and retrospectives remain future because both sprint end dates have not occurred."),
+              "The board truthfully shows 17 issues Done overall. QPOS-1, QPOS-2 and QPOS-3 were completed on 29 November; QPOS-26 and QPOS-27 are In Progress. QPOS-14 through QPOS-18 contain genuine pre-sprint implementation and QA comments but remain To Do for real Sprint 2 reverification. No fabricated bug is added. Sprint 1 closing evidence is prepared, but closure and retrospectives remain future until the scheduled sprint end."),
         PageBreak(),
     ]
 

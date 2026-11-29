@@ -1,6 +1,6 @@
 # QuickPOS evidence manifest
 
-**Cutoff:** 23 November 2026 (PKT). Record only observable files, URLs and events.
+**Cutoff:** 29 November 2026, 11:47 PKT. Record only observable files, URLs and events.
 
 | Task | Verified evidence | State |
 |---|---|---|
@@ -8,8 +8,8 @@
 | 2 | Screenshots 01–07; `docs/WEBSITE_FINAL_QA.md` | YES locally |
 | 3 | Invalid/valid form screenshots; 13-case runner; real 303/422 flow | YES locally |
 | 4 | Jira QPOS; 32 issues QPOS-1–QPOS-32; live count/type/status data verified | YES setup; authenticated UI captures remain |
-| 5 | QPOS Sprint 1 active 23–29 Nov with 6 Done and 3 In Progress; Sprint 2 planned 30 Nov–6 Dec | IN PROGRESS |
-| 6 | 14 issues Done overall; QPOS-32 Done; QPOS-26/QPOS-27 In Progress; QPOS-14–QPOS-18 retain factual pre-sprint evidence; retrospectives not yet written | PARTIAL |
+| 5 | QPOS Sprint 1 active until 29 Nov 18:00 PKT with 6 Done and 3 In Progress; Sprint 2 remains future for 30 Nov–6 Dec | IN PROGRESS; closing evidence prepared, not closed |
+| 6 | 17 issues Done overall; QPOS-1/QPOS-2/QPOS-3 completed at 11:42 PKT on 29 Nov; QPOS-26/QPOS-27 In Progress; retrospectives not yet written | PARTIAL |
 | 7 | https://github.com/ShawalAhmad10/QuickPOS-SPM and QPOS-23 open-PR Development linkage | YES |
 | 8 | Jira-keyed PRs #2 QPOS-23, #3 QPOS-19, #4 QPOS-24 | YES |
 | 9 | `docs/evidence/github/four-open-prs.png`; preserved same-owner AI-assisted findings | BLOCKED: no qualifying approval/merge |

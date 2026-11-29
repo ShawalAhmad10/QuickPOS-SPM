@@ -1,7 +1,7 @@
 # Complete grading traceability matrix
 
 **Authoritative source:** `docs/reference/CS4002_QuickPOS_Semester_Project_BCS9C_Fall2026.pdf`
-**Evidence cutoff:** 23 November 2026 (PKT). A passing engineering check does not imply a grade or completion of future Scrum/review events.
+**Evidence cutoff:** 29 November 2026, 11:47 PKT. A passing engineering check does not imply a grade or completion of future Scrum/review events.
 
 | Task | Marks | Verified evidence | Current status / gap |
 |---|---:|---|---|
@@ -10,7 +10,7 @@
 | 3. PHP contact validation | 10 | Real POST flows, 303/422 behavior, `tests/run.php` | **PASS locally**; live demonstration remains |
 | 4. Jira setup and backlog | 7 | QPOS Scrum project; 32 issues QPOS-1–QPOS-32; 7 epics, 15 stories, 5 tasks, 5 subtasks | **VERIFIED setup**; final screenshots/two detailed-story evidence remain |
 | 5. Exactly two sprints | 7 | Sprint 1 active 23–29 Nov with 6 Done and 3 In Progress; Sprint 2 planned 30 Nov–6 Dec | **IN PROGRESS**; both real closures/summaries remain |
-| 6. Bugs, reports, retrospectives | 6 | 14 Done, 5 In Progress, 13 To Do; QPOS-32 Done; QPOS-26/QPOS-27 In Progress | **PARTIAL**; reports and two completed retros remain future |
+| 6. Bugs, reports, retrospectives | 6 | 17 Done, 5 In Progress, 10 To Do; QPOS-1/QPOS-2/QPOS-3 completed 29 Nov; QPOS-26/QPOS-27 In Progress | **PARTIAL**; Sprint 1 closing evidence is prepared, but closure/report and both completed retros remain future |
 | 7. Repository and Jira integration | 5 | Public repo; QPOS-23 Development shows an open GitHub PR | **VERIFIED linkage**; final merged baseline remains |
 | 8. Jira-keyed branches and commits | 5 | QPOS-23, QPOS-19 and QPOS-24 branches/commits/PRs | **VERIFIED development evidence** |
 | 9. Four PRs and reviews | 7 | Genuine four-PR UI capture, green CI and preserved same-owner technical findings | **BLOCKED**; 0/4 merged, no qualifying approval, readable discussion capture remains |
