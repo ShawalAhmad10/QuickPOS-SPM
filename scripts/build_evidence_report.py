@@ -158,7 +158,7 @@ def page_header_footer(canvas, doc):
     canvas.line(18 * mm, 15 * mm, width - 18 * mm, 15 * mm)
     canvas.setFont("Helvetica", 7.2)
     canvas.setFillColor(SLATE)
-    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 3 December 2026")
+    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 4 December 2026")
     page_text = f"Page {doc.page}"
     canvas.drawString(width - 18 * mm - stringWidth(page_text, "Helvetica", 7.2), 10 * mm, page_text)
     canvas.restoreState()
@@ -205,11 +205,11 @@ def build():
             ["GitHub Work Identity 2", "Shawal Ahmad - ShawalAhmad97"],
             ["Identity Disclosure", "Both GitHub accounts belong to the same enrolled student."],
             ["Submitted To", "Miss Maham Saleem"],
-            ["Preparation Date", "3 December 2026"],
+            ["Preparation Date", "4 December 2026"],
         ], [47 * mm, 118 * mm], header=False),
         Spacer(1, 8 * mm),
         p("Submission evidence report", "Subhead"),
-        p("Prepared on 3 December while Sprint 2 remains active through 6 December 2026 at 18:00 PKT. The source represented in this report is the tested feature/project-documentation integration candidate. It is not final merged main because the qualifying PR-review arrangement is not evidenced.", "Callout"),
+        p("Prepared on 4 December from the merged and tested main branch. Sprint 2 remains active through 6 December 2026 at 18:00 PKT. Final main CI passed; Owner Self-Reviews are recorded accurately and are not presented as independent approvals.", "Callout"),
         PageBreak(),
     ]
 
