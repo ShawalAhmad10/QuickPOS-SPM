@@ -8,8 +8,8 @@
 | 1. UI and responsive design | 23 | Desktop/mobile screenshots; QA at 375/768/1280 and additional widths | **PASS locally**; evaluator judgment remains |
 | 2. Six required sections | 7 | Header, Hero, Features, Pricing, Contact, Footer; internal links checked | **PASS locally**; live demonstration remains |
 | 3. PHP contact validation | 10 | Real POST flows, 303/422 behavior, `tests/run.php` | **PASS locally**; live demonstration remains |
-| 4. Jira setup and backlog | 7 | QPOS Scrum project; 33 issues QPOS-1–QPOS-33; genuine backlog/Epic/Story captures | **VERIFIED** |
-| 5. Exactly two sprints | 7 | Sprint 1 closed 29 Nov with 6 Done and 3 carried; Sprint 2 active 30 Nov–6 Dec with 8 Done and 6 In Progress | **IN PROGRESS**; Sprint 2 must remain active until 6 Dec 18:00 PKT |
+| 4. Jira setup and backlog | 7 | QPOS Scrum project; 33/33 issues Done; genuine backlog/Epic/Story captures | **VERIFIED** |
+| 5. Exactly two sprints | 7 | Sprint 1 closed 29 Nov with 6 Done and 3 carried; Sprint 2 active 30 Nov–6 Dec with all 14 items Done | **IN PROGRESS**; Sprint 2 must remain active until 6 Dec 18:00 PKT |
 | 6. Bugs, reports, retrospectives | 6 | Genuine Bug QPOS-33 Done; Sprint 1 outcome recorded; Sprint 2 closure report/retro drafted | **PARTIAL**; finalize Sprint 2 report and retrospective only after actual closure |
 | 7. Repository and Jira integration | 5 | Public repo; QPOS-23 development activity and merged PR #2 | **VERIFIED** |
 | 8. Jira-keyed branches and commits | 5 | QPOS-23, QPOS-19 and QPOS-24 branches/commits/PRs | **VERIFIED development evidence** |
