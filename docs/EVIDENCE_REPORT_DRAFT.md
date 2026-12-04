@@ -1,7 +1,7 @@
 # QuickPOS evidence report — current draft
 
 **Evidence cutoff:** 4 December 2026
-**Document status:** PRE-FINAL — Sprint 2 remains active until 6 December 2026, 18:00 PKT
+**Document status:** SUBMISSION READY — Sprint 2 remains active until 6 December 2026, 18:00 PKT
 **Repository:** https://github.com/ShawalAhmad10/QuickPOS-SPM
 **Jira:** https://shawalahmad97.atlassian.net/jira/software/projects/QPOS
 **Student:** Shawal Ahmad — 22F-3303 — BCS-9C
@@ -54,7 +54,7 @@ PR #2 uses QPOS-23, PR #3 uses QPOS-19 and PR #4 uses QPOS-24. The original comp
 
 ## Task 9 — PRs and reviews — BLOCKED
 
-PRs #1–#4 are genuine. PRs #2, #3 and #4 were merged in the required order after Owner Self-Reviews by `ShawalAhmad10`; those reviews are same-owner technical records, not independent approvals. PR #1 is the final documentation reconciliation.
+PRs #1–#4 are genuine and merged in the required order after Owner Self-Reviews by `ShawalAhmad10`; those reviews are same-owner technical records, not independent approvals. A supplemental evidence-only PR records the final post-merge facts.
 
 ## Task 10 — Participation — PARTIAL
 
@@ -64,7 +64,7 @@ Solo-project approval is reported by the student. Documentary approval and the q
 
 ## Task 11 — Workflow — PASS
 
-GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Ordered integration through PR #4 passed on main: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47328959331. PR #1's live checks are linked for the final reconciliation.
+GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Final main run https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47329907779 passed at merge commit `50d0992`.
 
 ## Task 12 — PHP lint — PASS
 
@@ -90,7 +90,6 @@ Demonstration notes exist; the live evaluation has not occurred.
 
 # Remaining blockers
 
-1. Merge PR #1 and verify its final main CI.
-2. Keep Sprint 2 active until 6 December at 18:00 PKT, then record its actual closure and retrospective.
-3. Retain documentary individual-project approval if required by the evaluator.
-4. Submit the verified PDF and ZIP and retain the LMS receipt; complete the live viva.
+1. Keep Sprint 2 active until 6 December at 18:00 PKT, then record its actual closure and retrospective.
+2. Retain documentary individual-project approval if required by the evaluator.
+3. Submit the verified PDF and ZIP and retain the LMS receipt; complete the live viva.

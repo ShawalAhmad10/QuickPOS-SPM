@@ -12,13 +12,13 @@
 | 6 | Sprint 1 outcome/retro recorded; Sprint 2 closure report/retro clearly drafted | PARTIAL |
 | 7 | https://github.com/ShawalAhmad10/QuickPOS-SPM and QPOS-23 Development linkage | YES |
 | 8 | Jira-keyed PRs #2 QPOS-23, #3 QPOS-19, #4 QPOS-24 | YES |
-| 9 | Four genuine PRs; Owner Self-Reviews under `ShawalAhmad10`; ordered merges #2/#3/#4 complete; PR #1 final reconciliation | PARTIAL: reviews are not independent approvals |
+| 9 | Four genuine PRs; Owner Self-Reviews under `ShawalAhmad10`; ordered merges #2/#3/#4/#1 complete | PARTIAL: reviews are not independent approvals |
 | 10 | Individual project reported by Shawal Ahmad (22F-3303); both GitHub accounts disclosed as the same student | PARTIAL: documentary exception approval/review arrangement not included |
-| 11 | Workflow and passing main run `47328959331` | YES |
+| 11 | Workflow and final passing main run `47329907779` | YES |
 | 12 | Merged repository-wide discovery and 17/17 lint | YES |
 | 13 | Merged hardened runner and 13/13 tests | YES |
 | 14 | Failed/fixed run links plus genuine UI captures under `docs/evidence/github/` | YES |
-| 15 | PRE-FINAL evidence PDF and clean tested source ZIP | PARTIAL: final merged source, Sprint 2 closure and LMS submission absent |
+| 15 | Submission PDF and clean tested source ZIP | PARTIAL: Sprint 2 closure and LMS submission remain |
 | 16 | `docs/VIVA_PREPARATION.md` and `QuickPOS_Viva_Notes.md` | PREPARED; live viva future |
 
 ## Pull-request evidence
@@ -31,4 +31,4 @@
 
 ## Final capture still required
 
-PR #1 merge/final main CI; final PDF and source ZIP verification; Sprint 2 closure report/retrospective; documentary individual-project exception approval if required; LMS receipt. Genuine GitHub and Jira captures are retained.
+Sprint 2 closure report/retrospective; documentary individual-project exception approval if required; LMS receipt. Genuine GitHub and Jira captures are retained.
