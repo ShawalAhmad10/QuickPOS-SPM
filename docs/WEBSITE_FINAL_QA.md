@@ -4,6 +4,8 @@
 **Scope:** website only (`public/`, `src/`). No Git, Jira or CI actions were performed.
 **Environment:** PHP 8.3.36 CLI (`mbstring` not loaded — fallback path exercised), headless Chromium via agent-browser, Windows 10.
 
+**Repository note (29 Nov 2026):** these historical checks and captures remain the accepted website evidence. The source is now committed on the verified integration-candidate branch; no product code has been changed by the evidence refresh.
+
 ## Verdict
 All checks listed below were executed and passed. One defect-class gap was found and fixed (missing security headers / default session cookie flags). **The website is ready for GitHub integration.** Items under "Not verified" remain open.
 
@@ -79,4 +81,4 @@ These were captured locally on 2026-11-22 and have not been reviewed by a second
 - Nothing here proves remote CI, Jira or PR requirements; those belong to Codex.
 
 ## Ready for GitHub integration
-**YES** — website code is complete, linted, tested and evidenced locally. All changes are uncommitted.
+**YES** — website code is complete, linted, tested, evidenced locally and present on the verified integration-candidate branch.
