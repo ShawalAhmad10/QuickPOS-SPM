@@ -1,24 +1,24 @@
 # QuickPOS evidence manifest
 
-**Cutoff:** 29 November 2026, 12:21 PKT. Record only observable files, URLs and events.
+**Cutoff:** 4 December 2026. Record only observable files, URLs and events.
 
 | Task | Verified evidence | State |
 |---|---|---|
 | 1 | `docs/evidence/website/01-desktop-full-1280.png`, `02-mobile-full-375.png`; viewport audit | YES locally |
 | 2 | Screenshots 01–07; `docs/WEBSITE_FINAL_QA.md` | YES locally |
 | 3 | Invalid/valid form screenshots; 13-case runner; real 303/422 flow | YES locally |
-| 4 | Jira QPOS; 33 issues QPOS-1–QPOS-33; 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and genuine Bug QPOS-33 | YES setup; authenticated UI captures remain |
-| 5 | QPOS Sprint 1 active until 29 Nov 18:00 PKT with 6 Done and 3 In Progress; Sprint 2 remains future for 30 Nov–6 Dec | IN PROGRESS; closing evidence prepared, not closed |
-| 6 | 18 Done, 10 In Progress, 5 To Do; QPOS-33 genuine bug Done; Sprint 2 verification matrix prepared; retrospectives not yet written | PARTIAL |
-| 7 | https://github.com/ShawalAhmad10/QuickPOS-SPM and QPOS-23 open-PR Development linkage | YES |
+| 4 | Jira QPOS; 33 issues; genuine Bug QPOS-33; genuine backlog/Epic/Story UI captures | YES |
+| 5 | Sprint 1 closed with 6 Done/3 carried; Sprint 2 remains active | IN PROGRESS; Sprint 2 closes after 6 Dec 18:00 PKT |
+| 6 | Sprint 1 outcome/retro recorded; Sprint 2 closure report/retro clearly drafted | PARTIAL |
+| 7 | https://github.com/ShawalAhmad10/QuickPOS-SPM and QPOS-23 Development linkage | YES |
 | 8 | Jira-keyed PRs #2 QPOS-23, #3 QPOS-19, #4 QPOS-24 | YES |
-| 9 | `docs/evidence/github/four-open-prs.png`, `pr-1-technical-review-discussion.png`; preserved same-owner findings and resolution | BLOCKED: no qualifying approval/merge |
-| 10 | Approved Solo Project reported by Shawal Ahmad (22F-3303); both GitHub accounts disclosed as the same student | PARTIAL: documentary approval/review arrangement not included |
-| 11 | Workflow, stable main run, captured PR run `45160271783`, latest PR #1 runs `46235239803`/`46235242584`, and live checks | YES |
-| 12 | PR #4 repository-wide discovery and 17/17 lint | YES on open PR |
-| 13 | PR #3/#4 hardened runner and 13/13 tests | YES on open PR |
+| 9 | Four genuine PRs; Owner Self-Reviews under `ShawalAhmad10`; ordered merges #2/#3/#4 complete; PR #1 final reconciliation | PARTIAL: reviews are not independent approvals |
+| 10 | Individual project reported by Shawal Ahmad (22F-3303); both GitHub accounts disclosed as the same student | PARTIAL: documentary exception approval/review arrangement not included |
+| 11 | Workflow and passing main run `47328959331` | YES |
+| 12 | Merged repository-wide discovery and 17/17 lint | YES |
+| 13 | Merged hardened runner and 13/13 tests | YES |
 | 14 | Failed/fixed run links plus genuine UI captures under `docs/evidence/github/` | YES |
-| 15 | Required evidence PDF and source ZIP | PARTIAL: final merged source and LMS submission absent |
+| 15 | PRE-FINAL evidence PDF and clean tested source ZIP | PARTIAL: final merged source, Sprint 2 closure and LMS submission absent |
 | 16 | `docs/VIVA_PREPARATION.md` and `QuickPOS_Viva_Notes.md` | PREPARED; live viva future |
 
 ## Pull-request evidence
@@ -31,4 +31,4 @@
 
 ## Final capture still required
 
-Qualifying review/merge records; final main CI; post-merge Jira Development/status evidence; both sprint reports/retrospectives; authenticated Jira backlog/Epic/story/sprint captures; documentary solo approval if available; LMS receipt. Five genuine GitHub PR/CI/review captures are retained. Screenshots must remain readable and traceable to the actual UI and date.
+PR #1 merge/final main CI; final PDF and source ZIP verification; Sprint 2 closure report/retrospective; documentary individual-project exception approval if required; LMS receipt. Genuine GitHub and Jira captures are retained.

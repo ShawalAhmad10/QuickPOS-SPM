@@ -21,7 +21,8 @@ from reportlab.platypus import (
 ROOT = Path(__file__).resolve().parents[1]
 WEBSITE_EVIDENCE = ROOT / "docs" / "evidence" / "website"
 GITHUB_EVIDENCE = ROOT / "docs" / "evidence" / "github"
-OUTPUT = ROOT / "output" / "pdf" / "QuickPOS_Evidence_Report.pdf"
+JIRA_EVIDENCE = ROOT / "docs" / "evidence" / "jira"
+OUTPUT = ROOT / "output" / "submission" / "QuickPOS_Evidence_Report.pdf"
 
 NAVY = colors.HexColor("#0F172A")
 TEAL = colors.HexColor("#0891B2")
@@ -152,12 +153,12 @@ def page_header_footer(canvas, doc):
         canvas.setFont("Helvetica-Bold", 8)
         canvas.drawString(18 * mm, height - 7.5 * mm, "QuickPOS - CS4002 Evidence Report")
         canvas.setFont("Helvetica", 7.5)
-        canvas.drawRightString(width - 18 * mm, height - 7.5 * mm, "Verified integration candidate")
+        canvas.drawRightString(width - 18 * mm, height - 7.5 * mm, "Submission report - Sprint 2 active")
     canvas.setStrokeColor(LINE)
     canvas.line(18 * mm, 15 * mm, width - 18 * mm, 15 * mm)
     canvas.setFont("Helvetica", 7.2)
     canvas.setFillColor(SLATE)
-    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 29 November 2026")
+    canvas.drawString(18 * mm, 10 * mm, "Shawal Ahmad | 22F-3303 | BCS-9C | 3 December 2026")
     page_text = f"Page {doc.page}"
     canvas.drawString(width - 18 * mm - stringWidth(page_text, "Helvetica", 7.2), 10 * mm, page_text)
     canvas.restoreState()
@@ -199,16 +200,16 @@ def build():
             ["Submitted By", "Shawal Ahmad"],
             ["Roll Number", "22F-3303"],
             ["Class / Section", "BCS-9C"],
-            ["Group Description", "Approved Solo Project (student-reported; documentary proof not included)"],
+            ["Project Format", "Individual project (student-reported; exception proof not included)"],
             ["GitHub Work Identity 1", "Shawal Ahmad - ShawalAhmad10"],
             ["GitHub Work Identity 2", "Shawal Ahmad - ShawalAhmad97"],
             ["Identity Disclosure", "Both GitHub accounts belong to the same enrolled student."],
             ["Submitted To", "Miss Maham Saleem"],
-            ["Preparation Date", "29 November 2026"],
+            ["Preparation Date", "3 December 2026"],
         ], [47 * mm, 118 * mm], header=False),
         Spacer(1, 8 * mm),
-        p("Integration candidate status", "Subhead"),
-        p("The source represented in this report combines the genuine changes from PRs #2, #3, #4 and #1 on the feature/project-documentation branch. It is verified and green, but it is not final merged main because qualifying PR review evidence is not present.", "Callout"),
+        p("Submission evidence report", "Subhead"),
+        p("Prepared on 3 December while Sprint 2 remains active through 6 December 2026 at 18:00 PKT. The source represented in this report is the tested feature/project-documentation integration candidate. It is not final merged main because the qualifying PR-review arrangement is not evidenced.", "Callout"),
         PageBreak(),
     ]
 
@@ -216,13 +217,13 @@ def build():
     story += [
         p("Executive Summary", "Section"),
         p("QuickPOS is a responsive PHP marketing landing page for a fictional point-of-sale product. The project combines a six-section website, server-side contact validation, a Jira Scrum backlog, Jira-keyed GitHub development, automated PHP tests and a GitHub Actions workflow."),
-        p("The current candidate preserves the accepted website and integrates the real QPOS-23 Jira linkage documentation, QPOS-19 validation-test hardening, QPOS-24 repository-wide PHP linting and refreshed academic evidence. Local verification passes 17 PHP lint checks and 13 automated validation tests. All four open PRs have passing CI. No independent review or merge is claimed."),
+        p("The accepted website is preserved. PRs #2, #3 and #4 merged on 4 December 2026 after Owner Self-Reviews by ShawalAhmad10, and main CI passed. QPOS-19, QPOS-23 and QPOS-24 were accepted and moved to Done. Sprint 2 remains active through 6 December 2026. Owner Self-Reviews are same-owner technical records, not independent approvals."),
         p("Project Overview and Objectives", "Section"),
         styled_table([
             ["Objective", "Verified implementation"],
             ["Product", "Professional QuickPOS landing page with Header, Hero, Features, Pricing, Contact and Footer."],
             ["Backend behavior", "PHP POST validation, field-specific errors and one-time thank-you flow; no database or email delivery."],
-            ["Project management", "QPOS Scrum project with 33 issues, 18 Done overall and two correctly dated sprints."],
+            ["Project management", "QPOS Scrum project with 33 issues; Sprint 1 closed and Sprint 2 active."],
             ["Traceability", "QPOS keys appear in real branches, commits and PRs; QPOS-23 shows linked development activity."],
             ["Quality", "Repository-wide PHP lint, 13 executable validation cases and controlled failed-to-fixed CI evidence."],
             ["Delivery", "Verified integration-candidate ZIP, evidence report, viva notes and explicit remaining gaps."],
@@ -271,7 +272,7 @@ def build():
     # Part B
     story += [
         p("Part B - Jira Agile Project Management", "Section"),
-        p("The following evidence is derived from the authorized Jira connector on 29 November 2026. It is presented as labeled data, not as an invented interface screenshot.", "Callout"),
+        p("The following evidence combines authorized Jira data with genuine Jira UI captures made on 3 December 2026 in a new, visible, isolated Microsoft Edge profile. The profile was outside the repository; no personal Chrome session, desktop control, password, OTP or cookie export was used.", "Callout"),
         *task("Task 4 - Jira Setup, Epics and Backlog", "PASS",
               "The real QuickPOS - SPM Jira project (key QPOS) contains 33 issues assigned to Shawal Ahmad. The hierarchy includes the six required functional Epics, Testing and CI, and one genuine Bug."),
         styled_table([
@@ -283,16 +284,29 @@ def build():
             ["Bug", "1", "QPOS-33 genuine preflight security/session defect"],
             ["Total", "33", "QPOS-1 through QPOS-33"],
         ], [35 * mm, 20 * mm, 110 * mm]),
-        p("Jira UI capture remains outstanding. Chrome was open to ChatGPT rather than an authenticated Jira page, so browser troubleshooting was skipped and no Jira interface was simulated. The connector independently reconfirmed 33 issues: 18 Done, 10 In Progress and 5 To Do.", "Callout"),
+        *evidence_image("01-backlog.png", "Figure B1. Actual QPOS backlog showing Sprint 2 and the current 26 Done / 7 In Progress / 0 To Do project state.", 165 * mm, 108 * mm, JIRA_EVIDENCE),
+        PageBreak(),
+        p("Part B - Jira Epic and Story Evidence", "Section"),
+        *evidence_image("02-epic-qpos-1.png", "Figure B2. Actual QPOS-1 Epic with its child work items at 100% Done.", 165 * mm, 67 * mm, JIRA_EVIDENCE),
+        Spacer(1, 3 * mm),
+        *evidence_image("03-story-qpos-8.png", "Figure B3. Actual QPOS-8 Story showing Done status and recorded acceptance evidence.", 165 * mm, 67 * mm, JIRA_EVIDENCE),
+        Spacer(1, 3 * mm),
+        *evidence_image("04-story-qpos-16.png", "Figure B4. Actual QPOS-16 Story showing Done status and the real Sprint 2 acceptance-verification comment.", 165 * mm, 67 * mm, JIRA_EVIDENCE),
+        PageBreak(),
         *task("Task 5 - Two Sprints: Planning and Development", "PARTIAL",
-              "Exactly two one-week sprints exist with the assignment dates and clear goals. Sprint 1 is active with 6 Done and 3 In Progress; Sprint 2 is future. Neither sprint is prematurely reported complete."),
+              "Exactly two one-week sprints exist with the assignment dates and clear goals. Sprint 1 closed on 29 November at 18:33 PKT with 6 Done and 3 carried items. Sprint 2 is active through 6 December at 18:00 PKT with 8 Done and 6 In Progress. Sprint 2 is not prematurely reported complete."),
         styled_table([
             ["Sprint", "ID / state", "Dates", "Current evidence"],
-            ["QPOS Sprint 1", "69 / active", "23-29 Nov 2026", "9 issues: 6 Done, 3 In Progress"],
-            ["QPOS Sprint 2", "70 / future", "30 Nov-6 Dec 2026", "Planned with testing, CI and evidence goal"],
+            ["QPOS Sprint 1", "69 / closed", "23-29 Nov 2026", "Closed 18:33 PKT: 6 Done, 3 carried"],
+            ["QPOS Sprint 2", "70 / active", "30 Nov-6 Dec 2026", "14 issues: 8 Done, 6 In Progress"],
         ], [38 * mm, 30 * mm, 35 * mm, 62 * mm]),
+        *evidence_image("07-sprint-2-board.png", "Figure B5. Actual active Sprint 2 board showing 8 Done, 6 In Progress and 0 To Do.", 165 * mm, 104 * mm, JIRA_EVIDENCE),
         *task("Task 6 - Risk/Bug Tracking, Progress and Retrospectives", "PARTIAL",
-              "The board truthfully shows 18 Done, 10 In Progress and 5 To Do. Genuine Bug QPOS-33 records the preflight security-header/session-cookie defect and is Done. QPOS-14 through QPOS-18 remain To Do for real Sprint 2 reverification. Sprint 2 verification actions are prepared, but closure and retrospectives remain future until the scheduled sprint ends."),
+              "The board truthfully shows 26 Done, 7 In Progress and 0 To Do. Genuine Bug QPOS-33 is Done. QPOS-14 through QPOS-18 and their Pricing, Contact and Footer Epics QPOS-4 through QPOS-6 are Done after real acceptance checks. Sprint 2 closure report and retrospective are prepared only as drafts until the scheduled end."),
+        PageBreak(),
+        p("Part B - Jira Development Integration", "Section"),
+        *evidence_image("09-qpos-23-development-panel.png", "Figure B6. Actual QPOS-23 Development panel showing linked GitHub PR #2 and combined PR #1.", 165 * mm, 112 * mm, JIRA_EVIDENCE),
+        p("The current team-managed Jira project exposes Board and Backlog but no Sprint report or Burndown navigation. One direct route attempt for each report returned Jira's genuine not-found page; those failed-route images were discarded. Sprint 1 closure facts therefore remain supported by Jira data (closed 29 November 2026 at 18:33 PKT, 6 Done and 3 carried), not by a fabricated report screenshot.", "Callout"),
         PageBreak(),
     ]
 
@@ -300,7 +314,7 @@ def build():
     story += [
         p("Part C - GitHub Collaboration", "Section"),
         *task("Task 7 - Repository, README and Jira Integration", "PASS",
-              f"The public repository is {link('https://github.com/ShawalAhmad10/QuickPOS-SPM')}. QPOS-23 displays linked GitHub development activity. The README contains purpose, identity, technology, local run, test and CI information. The final main branch is still the stable baseline."),
+              f"The public repository is {link('https://github.com/ShawalAhmad10/QuickPOS-SPM')}. QPOS-23 displays linked GitHub development activity and is Done after PR #2 merged. The README contains purpose, identity, local run, test and CI information."),
         *task("Task 8 - Jira-Linked Branches and Meaningful Commits", "PASS",
               "Real Jira keys are used in the QPOS-23, QPOS-19 and QPOS-24 development branches, commits and PRs. The already-complete website was published as one truthful initial baseline rather than divided into fabricated historical work."),
         styled_table([
@@ -308,12 +322,12 @@ def build():
             ["#2", "QPOS-23 Jira development integration", "8024ec2", "45109153077 - PASS"],
             ["#3", "QPOS-19 validation test hardening", "9d17c8c", "45112783653 - PASS"],
             ["#4", "QPOS-24 repository-wide PHP lint", "881232b", "45112936298 - PASS"],
-            ["#1", "Combined documentation/evidence candidate", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1", "live PR"), link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1/checks", "current checks")],
+            ["#1", "Combined documentation/evidence candidate", "653008c", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1/checks", "current checks")],
         ], [14 * mm, 72 * mm, 25 * mm, 54 * mm]),
-        *task("Task 9 - Pull Requests and Code Review", "BLOCKED",
-              "Four meaningful PRs are open, mergeable and green. AI-assisted technical findings are visibly labeled and do not count as independent human approvals. GitHub reports no qualifying reviews; therefore no PR is merged. Prepared order: #2, #3, #4, then #1."),
+        *task("Task 9 - Pull Requests and Code Review", "PARTIAL",
+              "Four meaningful PRs exist. PRs #2, #3 and #4 merged in order after Owner Self-Reviews by ShawalAhmad10. PR #1 contains the final documentation reconciliation. The reviews are accurately recorded as same-owner technical reviews and are not independent approvals."),
         *task("Task 10 - Balanced Participation and GitHub Activity", "PARTIAL",
-              "This is an Approved Solo Project according to the student; documentary approval is not included in the repository. ShawalAhmad10 and ShawalAhmad97 are two work identities of the same enrolled student, Shawal Ahmad (22F-3303), not separate contributors. The student remains responsible for explaining all work in the viva."),
+              "This is an individual project according to the student; documentary approval for the exceptional review arrangement is not included in the repository. ShawalAhmad10 and ShawalAhmad97 are two work identities of the same enrolled student, Shawal Ahmad (22F-3303), not separate contributors. The student remains responsible for explaining all work in the viva."),
         p("The following genuine GitHub capture was made in a fresh isolated headless profile on 23 November 2026. It shows all four open PRs and their green check summaries.", "Callout"),
         *evidence_image("four-open-prs.png", "Figure C1. GitHub Pull requests page showing four open PRs and passing checks.", 150 * mm, 95 * mm, GITHUB_EVIDENCE),
         Spacer(1, 4 * mm),
@@ -322,7 +336,7 @@ def build():
         p("Part C - Technical Review Discussion", "Section"),
         *evidence_image("pr-1-technical-review-discussion.png", "Figure C2. Actual PR #1 technical findings and resolution, explicitly labeled as same-owner evidence rather than independent approval.", 165 * mm, 126 * mm, GITHUB_EVIDENCE),
         Spacer(1, 4 * mm),
-        p("This capture is genuine review-discussion evidence. GitHub still reports no submitted qualifying review, so Task 9 remains blocked and no merge is claimed.", "Callout"),
+        p("This capture is genuine technical discussion evidence. It predates the 4 December Owner Self-Reviews and ordered merges and is retained as an audit record.", "Callout"),
         PageBreak(),
     ]
 
@@ -341,10 +355,11 @@ def build():
             ["Verification", "Observed result", "Evidence"],
             ["Candidate PHP lint", "PASS - 17/17", "Local repository-wide run"],
             ["Candidate automated tests", "PASS - 13/13", "php tests/run.php"],
-            ["Stable main CI", "PASS", "Actions run 45043988754"],
+            ["Integrated main CI", "PASS", "Actions run 47328959331"],
             ["Controlled negative CI", "FAIL as intended", "Actions run 45110283311"],
             ["Corrected CI", "PASS", "Actions run 45110435088"],
             ["PR #1 current checks", "See live result", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1/checks", "PR #1 checks")],
+            ["PR #1 latest push / PR", "PASS / PASS", "Runs 46239056507 / 46239062349"],
         ], [45 * mm, 42 * mm, 78 * mm]),
         *evidence_image("ci-passing-run-45160271783.png", "Figure D1. Captured PR #1 CI run 45160271783 completed successfully; the live checks link above remains current.", 165 * mm, 108 * mm, GITHUB_EVIDENCE),
         PageBreak(),
@@ -361,17 +376,17 @@ def build():
         Indenter(left=10 * mm),
         p("Part E - Submission and Viva Readiness", "Section"),
         *task("Task 15 - Submission Package and Evidence Report", "PARTIAL",
-              "The package contains the verified integration-candidate source, README, tests, workflow, evidence PDF, final audit and viva notes. The ZIP is not represented as merged main. Final LMS submission and evaluator access confirmation remain external activities."),
+              "The package contains the tested repository source, README, tests and workflow plus this evidence PDF. Sprint 2 closure and LMS submission remain future activities."),
         *task("Task 16 - Live Viva and Evaluation", "PARTIAL",
               "Viva notes cover the product, PHP validation, architecture, Jira, PR traceability, tests, CI failure/fix evidence, identity disclosure and remaining gaps. The live evaluation has not yet occurred."),
-        p("Submission Candidate Contents", "Subhead"),
+        p("Submission Contents", "Subhead"),
         styled_table([
             ["Artifact", "Purpose / state"],
-            ["QuickPOS_Source.zip", "Verified integration candidate, not merged main"],
-            ["QuickPOS_Evidence_Report.pdf", "Tasks 1-16 report with genuine website/GitHub captures and labeled Jira connector data"],
+            ["QuickPOS_Source.zip", "Clean tested repository source"],
+            ["QuickPOS_Evidence_Report.pdf", "Tasks 1-16 report with genuine website, GitHub and Jira evidence"],
         ], [50 * mm, 105 * mm]),
         p("Academic and identity statement", "Subhead"),
-        p("Submitted by Shawal Ahmad, roll number 22F-3303, BCS-9C, to Miss Maham Saleem. The group description is Approved Solo Project based on the student's report. No documentary approval attachment, second enrolled student, independent reviewer, PR merge, sprint closure, grade or LMS receipt is fabricated."),
+        p("Submitted by Shawal Ahmad, roll number 22F-3303, BCS-9C, to Miss Maham Saleem. The project is individual based on the student's report. No documentary exception approval, second enrolled student, independent reviewer, PR merge, sprint closure, grade or LMS receipt is fabricated."),
         Indenter(left=-10 * mm),
         PageBreak(),
     ]
@@ -383,12 +398,12 @@ def build():
         ["1", "Responsive product UI", "PASS", "Desktop and mobile evidence; multi-width QA complete."],
         ["2", "Six required sections", "PASS", "All sections and CTA/navigation behavior verified."],
         ["3", "PHP validation", "PASS", "Real invalid/valid flows and 13 automated cases."],
-        ["4", "Jira backlog", "PASS", "33 issues with required hierarchy and genuine Bug QPOS-33; Jira UI screenshots remain."],
-        ["5", "Two sprints", "PARTIAL", "Sprint 1 active; Sprint 2 future; close only on real dates."],
-        ["6", "Bugs/progress/retros", "PARTIAL", "Complete reports and two retrospectives after sprint closures."],
+        ["4", "Jira backlog", "PASS", "33 issues and genuine backlog/Epic/Story/board captures retained."],
+        ["5", "Two sprints", "PARTIAL", "Sprint 1 closed; Sprint 2 active until 6 Dec 18:00 PKT."],
+        ["6", "Bugs/progress/retros", "PARTIAL", "Sprint 1 outcome recorded; Sprint 2 closure/retro remain drafts."],
         ["7", "Repo/README/integration", "PASS", "Public repo and QPOS-23 development link verified."],
         ["8", "Branches/commits", "PASS", "QPOS-keyed development evidence present."],
-        ["9", "PRs/reviews", "BLOCKED", "Obtain qualifying review evidence and merge four PRs."],
+        ["9", "PRs/reviews", "PARTIAL", "Four PRs and Owner Self-Reviews; independent-review risk remains."],
         ["10", "Participation", "PARTIAL", "Solo status reported; documentary proof/review arrangement not included."],
         ["11", "CI workflow", "PASS", "Required triggers, Ubuntu and PHP setup verified."],
         ["12", "PHP lint", "PASS", "17/17 tracked PHP files pass."],
@@ -432,27 +447,25 @@ def build():
         ["PR #2", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/2")],
         ["PR #3", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/3")],
         ["PR #4", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/4")],
-        ["Stable main CI", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45043988754")],
+        ["Integrated main CI", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47328959331")],
         ["Controlled failed CI", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110283311")],
         ["Corrected passing CI", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110435088")],
         ["PR #1 current checks", link("https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/1/checks")],
         ["Website evidence", "docs/evidence/website/01 through 07"],
         ["GitHub UI evidence", "docs/evidence/github/ (four genuine captures)"],
+        ["Jira UI evidence", "docs/evidence/jira/ (six genuine captures)"],
         ["Official requirements", "CS4002 QuickPOS Semester Project brief, 7 pages"],
     ]
     story.append(styled_table(references, [50 * mm, 115 * mm]))
     story += [
         p("Accurate Remaining Gaps", "Section"),
-        p("1. Capture readable Jira backlog, one Epic, two detailed Stories, Sprint 1 board and Sprint 2 planned-state UI screenshots from an authenticated isolated session.", "BodyQ"),
-        p("2. Obtain and retain the actual qualifying PR review arrangement and visible review evidence.", "BodyQ"),
-        p("3. Merge PRs #2, #3, #4 and #1 only when authorized; then verify final main CI and Jira linkage.", "BodyQ"),
-        p("4. Complete Sprint 1 and Sprint 2 on their real dates, then add sprint reports and retrospectives.", "BodyQ"),
-        p("5. Retain documentary solo-project approval if available; this report records only the student's statement.", "BodyQ"),
-        p("6. Submit the final merged-main ZIP/report through the designated channel and retain the receipt.", "BodyQ"),
-        p("7. Complete the live viva.", "BodyQ"),
+        p("1. Merge PR #1 and verify final main CI.", "BodyQ"),
+        p("2. Keep Sprint 2 active until 6 December 18:00 PKT, then close it and finalize its report and retrospective from the actual outcome.", "BodyQ"),
+        p("3. Retain documentary individual-project/review approval if required by the evaluator.", "BodyQ"),
+        p("4. Submit the PDF and ZIP through the designated channel, retain the receipt, and complete the live viva.", "BodyQ"),
         Spacer(1, 5 * mm),
         p("Final integrity statement", "Task"),
-        p("This report does not claim a second enrolled student, independent approval, merged PRs, completed future sprints, a final grade or an LMS submission receipt. API-derived Jira and GitHub facts are labeled as data rather than interface screenshots. Missing screenshot-only evidence is explicitly reported instead of fabricated."),
+        p("This report does not claim a second enrolled student, independent approval, completed future sprints, a final grade or an LMS submission receipt. Genuine Jira/GitHub captures are distinguished from connector data."),
     ]
 
     doc.build(story, onFirstPage=page_header_footer, onLaterPages=page_header_footer)

@@ -1,15 +1,16 @@
 # QuickPOS evidence report — current draft
 
-**Evidence cutoff:** 29 November 2026, 12:21 PKT
+**Evidence cutoff:** 4 December 2026
+**Document status:** PRE-FINAL — Sprint 2 remains active until 6 December 2026, 18:00 PKT
 **Repository:** https://github.com/ShawalAhmad10/QuickPOS-SPM
 **Jira:** https://shawalahmad97.atlassian.net/jira/software/projects/QPOS
 **Student:** Shawal Ahmad — 22F-3303 — BCS-9C
-**Group description:** Approved Solo Project (student-reported; documentary proof not included)
+**Project format:** Individual project (student-reported; documentary exception proof not included)
 **Submitted to:** Miss Maham Saleem
 
 ## Contributor and review disclosure
 
-`ShawalAhmad10` is the primary account. `ShawalAhmad97` is controlled by the same person and is not a second student or independent reviewer. Four PRs are open with passing CI, but no qualifying approval or merge is claimed.
+`ShawalAhmad10` is the primary account. `ShawalAhmad97` is controlled by the same person and is not a second student or independent reviewer. Reviews are accurately labeled Owner Self-Review and do not claim independent approval.
 
 # Part A — Website development
 
@@ -29,17 +30,17 @@ The contact form validates required Name/Email/Message fields and email format o
 
 ## Task 4 — Jira backlog — VERIFIED setup
 
-QPOS is a real Scrum project with 33 issues (QPOS-1–QPOS-33): 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and 1 Bug. Chrome was open to ChatGPT rather than an authenticated Jira page, so browser troubleshooting was skipped and no simulated Jira UI was created.
+QPOS is a real Scrum project with 33 issues (QPOS-1–QPOS-33): 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and 1 Bug. Six genuine UI captures were made on 3 December in a new visible Microsoft Edge profile outside the repository: backlog, QPOS-1, QPOS-8, QPOS-16, the active Sprint 2 board and QPOS-23's GitHub Development panel. No personal Chrome session, desktop control, password, OTP, cookie export or simulated Jira UI was used.
 
-As of 29 November 2026 at 12:21 PKT, 18 issues are Done, 10 In Progress and 5 To Do. QPOS-33 records the genuine preflight security-header/session-cookie defect and is Done. QPOS-4 through QPOS-7, QPOS-22 and QPOS-26 are now In Progress. Sprint 1 still contains 6 Done and 3 In Progress. QPOS-14 through QPOS-18 remain To Do pending real Sprint 2 reverification.
+QPOS-19, QPOS-23 and QPOS-24 were accepted and moved to Done on 4 December after their PRs merged and main CI passed. The remaining work is the final documentation/report/package set; Sprint 2 remains active.
 
 ## Task 5 — Two sprints — IN PROGRESS
 
-Sprint 1 is active for 23–29 November 2026 and is scheduled to end at 18:00 PKT. Its factual closing evidence is prepared but it has not been closed early. Sprint 2 remains future for 30 November–6 December 2026. Final Jira summaries remain future work.
+Sprint 1 closed on 29 November 2026 at 18:33 PKT with 6 Done and 3 carried items. Sprint 2 is active for 30 November–6 December 2026 with 8 Done and 6 In Progress. Its closure report and retrospective are clearly labeled drafts.
 
 ## Task 6 — Bugs, reports and retrospectives — PARTIAL
 
-Only genuine issue activity is recorded. The Sprint 2 report now maps every story to existing evidence and an exact verification action. Sprint outcomes and both retrospectives remain factual drafts until the real closure events.
+Only genuine issue activity is recorded. Sprint 1's result and retrospective are recorded from the closed sprint. Sprint 2's outcome and retrospective remain drafts until its real closure.
 
 # Part C — GitHub collaboration and Jira integration
 
@@ -53,9 +54,9 @@ PR #2 uses QPOS-23, PR #3 uses QPOS-19 and PR #4 uses QPOS-24. The original comp
 
 ## Task 9 — PRs and reviews — BLOCKED
 
-PRs #1–#4 are genuine and green. The report includes a genuine four-PR capture and a readable public PR #1 discussion capture showing the technical findings, resolution and explicit same-owner/non-approval disclosure. These comments do not count as independent approvals. No PR is merged. The prepared order is #2 → #3 → #4 → refreshed #1.
+PRs #1–#4 are genuine. PRs #2, #3 and #4 were merged in the required order after Owner Self-Reviews by `ShawalAhmad10`; those reviews are same-owner technical records, not independent approvals. PR #1 is the final documentation reconciliation.
 
-## Task 10 — Participation — BLOCKED
+## Task 10 — Participation — PARTIAL
 
 Solo-project approval is reported by the student. Documentary approval and the qualifying PR-review arrangement are not included.
 
@@ -63,13 +64,13 @@ Solo-project approval is reported by the student. Documentary approval and the q
 
 ## Task 11 — Workflow — PASS
 
-GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Stable main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45043988754. Sprint-readiness commit `b64c575` passed push run `46235239803` and PR run `46235242584`; the report also links PR #1's live checks.
+GitHub Actions runs on main, feature/bugfix pushes and pull requests to main using Ubuntu and PHP 8.3. Ordered integration through PR #4 passed on main: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47328959331. PR #1's live checks are linked for the final reconciliation.
 
-## Task 12 — PHP lint — PASS on open PR
+## Task 12 — PHP lint — PASS
 
 PR #4 discovers every tracked `*.php` path and passes 17/17 files.
 
-## Task 13 — PHP validation tests — PASS on open PR
+## Task 13 — PHP validation tests — PASS
 
 The dependency-free runner passes 13/13, treats warnings/notices as failures and proves exact maximum-length fixtures.
 
@@ -89,7 +90,7 @@ Demonstration notes exist; the live evaluation has not occurred.
 
 # Remaining blockers
 
-1. Documentary solo-project approval if available and the qualifying PR-review arrangement.
-2. Four legitimate reviews and authorized merges, then final main CI/Jira verification.
-3. Real completion of both sprints, reports and retrospectives.
-4. Authenticated Jira UI captures and the LMS submission receipt.
+1. Merge PR #1 and verify its final main CI.
+2. Keep Sprint 2 active until 6 December at 18:00 PKT, then record its actual closure and retrospective.
+3. Retain documentary individual-project approval if required by the evaluator.
+4. Submit the verified PDF and ZIP and retain the LMS receipt; complete the live viva.

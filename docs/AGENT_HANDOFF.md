@@ -153,3 +153,31 @@ Do not overwrite previous entries; append new entries after this heading. Keep s
 - Report/files changed: integrated the genuine review-discussion capture into the existing report and removed only the resolved discussion-screenshot gap. Existing website/GitHub evidence and all Task 1–16 content were preserved. Source ZIP was not rebuilt because source code did not change.
 - Verification: updated PDF is 14 A4 pages; changed pages 8–14 were rendered and visually inspected with no clipping, overlap or unreadable content. No PHP test or lint rerun was performed because this was evidence/report-only work.
 - Open blockers: six authenticated Jira UI screenshots, qualifying review/merge evidence, sprint closures, LMS receipt and viva remain. Same-owner discussion evidence is not an independent approval.
+
+### 2026-12-03 — Codex — PRE-FINAL submission preparation
+- Code/files changed: refreshed existing evidence/report sources and sprint reports; generated a PRE-FINAL evidence PDF and clean source ZIP under `output/submission/`. Accepted `public/**` and `src/**` were not redesigned.
+- Real commands/tests: GitHub identity/remote/PR audit; authorized Jira connector audit; PHP lint and `php tests/run.php`; PDF render/visual QA; ZIP entry/hash verification.
+- External actions/URLs: GitHub verified as `ShawalAhmad10`; PRs #1–#4 remain OPEN, MERGEABLE, green and have zero submitted reviews. No remote write, merge, Jira transition, sprint closure or LMS action was performed.
+- Jira status and issue keys: 33 total; 26 Done, 7 In Progress, 0 To Do. Sprint 1 is closed with 6 Done and 3 carried. Sprint 2 is active with 8 Done and 6 In Progress through 6 Dec 18:00 PKT. QPOS-14–QPOS-18 and QPOS-4–QPOS-6 are Done.
+- Open blockers: qualifying review arrangement, four authorized merges, final main CI, authenticated Jira UI screenshots, Sprint 2 closure/report/retrospective, LMS receipt and viva. The isolated Jira browser redirected to login and capture was skipped.
+- Next action + owner: on 6 Dec at or after 18:00 PKT, re-read and close Sprint 2, finalize its report/retrospective, and only perform merges if qualifying authorization and reviews exist.
+
+### 2026-12-03 — Codex — Jira capture and PR integration follow-up
+- Screenshot attempt: requested new isolated visible Microsoft Edge session could not be created because Edge browser control was unavailable to this task. The attempt stopped after one failure; no personal Chrome, desktop, password, OTP, cookie or simulated Jira UI was used. No Jira screenshots were added.
+- GitHub verification: active account remains `ShawalAhmad10`; PRs #2, #3, #4 and #1 remain OPEN, MERGEABLE and green with zero submitted reviews.
+- Authorization result: repository and course records still contain no written instructor-approved solo review alternative or genuine authorized reviewer evidence. No PR was merged and no main CI run was claimed.
+- Report action: refreshed the existing PRE-FINAL PDF with the exact Jira/Edge blocker and current PR status. The source ZIP was not rebuilt because source and integration did not change.
+- Remaining action: enable a controllable isolated Edge session for Jira capture; obtain documentary review authorization and genuine reviews; keep Sprint 2 active until 6 Dec 18:00 PKT.
+
+### 2026-12-03 — Codex — isolated Jira evidence and PRE-FINAL package refresh
+- Evidence captured: a new visible isolated Microsoft Edge profile outside the repository produced six genuine readable Jira captures: backlog, QPOS-1, QPOS-8, QPOS-16, active Sprint 2 board and QPOS-23 Development panel. No personal Chrome session, desktop control, password, OTP or cookie export was used.
+- Report limitations: the team-managed project exposed no Sprint report or Burndown navigation, and one direct route attempt for each returned Jira's not-found page. Those failed-route images were discarded; no report screenshot was simulated.
+- GitHub/Jira integrity: the four PRs remain unmerged because documentary instructor approval for the exceptional individual-project review arrangement is absent. Consequently QPOS-19, QPOS-23 and QPOS-24 remain In Progress and Sprint 2 remains active.
+- Package action: refreshed the PRE-FINAL evidence report and tested integration-candidate ZIP from the actual current candidate. December 6 work is limited to actual sprint closure/metrics, final report labeling, delivery verification and LMS submission unless review authorization first enables integration.
+
+### 2026-12-04 16:53 PKT — Codex — owner self-review and ordered integration
+- GitHub identity: authenticated primary account `ShawalAhmad10`; remote verified as `ShawalAhmad10/QuickPOS-SPM`. `ShawalAhmad97` was not used and remains the same student's secondary account.
+- Reviews/merges: submitted clearly labeled Owner Self-Reviews as `COMMENTED` reviews, not approvals. Merged PR #2 (`4fb0e4b`), PR #3 (`2ca66d5`) and PR #4 (`ee6adb5`) in the required order. Main CI run `47328959331` passed after PR #4.
+- Jira acceptance: added merge/CI evidence to QPOS-19, QPOS-23 and QPOS-24 and transitioned all three from In Progress to Done. Sprint 2 remains active through 6 Dec 18:00 PKT.
+- Documentation: reconciled README, Task 1-16 matrix, evidence manifest/draft, technical audit, Sprint 2 report and PDF builder to the observed merge/Jira state. Added six genuine Jira screenshots already captured on 3 Dec. Accepted `public/**` and `src/**` were not changed.
+- Remaining work: publish/review/merge PR #1, verify final main CI, generate and visually verify the final PDF, build and validate the final source ZIP, then complete QPOS-22/QPOS-26/QPOS-27 and parent Epic QPOS-7. Academic risk remains because Owner Self-Review is not independent review evidence.

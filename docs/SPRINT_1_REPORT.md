@@ -1,30 +1,31 @@
 # Sprint 1 report — QuickPOS
 
 **Dates:** 23–29 November 2026
-**Status at evidence cutoff (29 Nov 2026, 12:21 PKT): ACTIVE — scheduled to end at 18:00 PKT**
+**Final status:** CLOSED on 29 Nov 2026 at 18:33 PKT
 **Goal:** deliver and evidence the responsive QuickPOS foundation with traceable Jira/GitHub work.
 
-## Verified current activity
+## Verified closure outcome
 
-- QPOS Sprint 1 is active on board 35.
-- Sprint 1 contains 9 issues: 6 Done and 3 In Progress.
+- QPOS Sprint 1 is closed on board 35.
+- Sprint 1 closed with 9 issues: 6 Done and 3 incomplete/carry-over items.
 - Completed in Sprint 1: QPOS-8, QPOS-9, QPOS-10, QPOS-11, QPOS-12 and QPOS-13.
-- Carry-over candidates if unchanged at closure: QPOS-19, QPOS-23 and QPOS-24. They remain In Progress because their PR work is not merged.
+- QPOS-19, QPOS-23 and QPOS-24 were carried into Sprint 2 and remain In Progress because their PR work is not merged.
 - QPOS-1, QPOS-2 and QPOS-3 were moved from To Do to Done at 11:42 PKT on 29 Nov. They are project Epics, not part of the 9-issue Sprint 1 commitment.
-- Project totals are 18 Done, 10 In Progress and 5 To Do. Genuine Bug QPOS-33 is Done; it is outside the Sprint 1 commitment.
+- The closed-sprint result was 6/9 completed (67%).
 - Four project PRs remain open, CLEAN/MERGEABLE and green. All have zero submitted reviews; review/merge remains blocked on the permitted course arrangement.
-- Sprint 2 remains future, scheduled for 30 November–6 December 2026.
+- Sprint 2 is active for 30 November–6 December 2026.
 
-## Closing evidence prepared
+## Closing evidence
 
 - Planned issue count: 9.
-- Completed issue count at this cutoff: 6.
-- Incomplete/carry-over count at this cutoff: 3 (QPOS-19, QPOS-23, QPOS-24).
-- Review result at this cutoff: no qualifying submitted review and no merge.
-- Main result at this cutoff: unchanged at `fe10bd36b1eb77907a222d8f74d9c28b7aad38f5`; latest main CI run `45043988754` passed.
-
-Do not close the sprint or write the retrospective before 18:00 PKT. At closure, re-read Jira and replace the cutoff figures only if the board changed; record the real Jira sprint report URL and final destination of incomplete issues.
+- Completed issue count: 6.
+- Incomplete/carry-over count: 3 (QPOS-19, QPOS-23, QPOS-24).
+- Review result: no qualifying submitted review and no merge.
+- Main result: unchanged at `fe10bd36b1eb77907a222d8f74d9c28b7aad38f5`; main CI run `45043988754` passed.
 
 ## Retrospective
 
-Not yet written. Complete only after the real sprint closure using observed outcomes.
+- What went well: all six foundation stories were completed and the board kept the remaining integration work visible rather than overstating completion.
+- Challenge: the qualifying review arrangement was not evidenced, so three PR-dependent items could not be merged or marked Done.
+- Improvement for Sprint 2: separate acceptance-verifiable website stories from integration-dependent work and keep final documentation synchronized with live Jira counts.
+- Sprint report URL: not captured in an authenticated isolated browser; the connector verified sprint ID 69 and its closed result.
