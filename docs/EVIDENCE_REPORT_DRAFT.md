@@ -32,11 +32,11 @@ The contact form validates required Name/Email/Message fields and email format o
 
 QPOS is a real Scrum project with 33 issues (QPOS-1–QPOS-33): 7 Epics, 15 Stories, 5 Tasks, 5 Subtasks and 1 Bug. Six genuine UI captures were made on 3 December in a new visible Microsoft Edge profile outside the repository: backlog, QPOS-1, QPOS-8, QPOS-16, the active Sprint 2 board and QPOS-23's GitHub Development panel. No personal Chrome session, desktop control, password, OTP, cookie export or simulated Jira UI was used.
 
-QPOS-19, QPOS-23 and QPOS-24 were accepted and moved to Done on 4 December after their PRs merged and main CI passed. The remaining work is the final documentation/report/package set; Sprint 2 remains active.
+All 33 Jira issues are Done after actual acceptance. QPOS-19, QPOS-23 and QPOS-24 closed after their PRs merged and main CI passed; QPOS-22, QPOS-26, QPOS-27 and parent Epic QPOS-7 closed after the final documentation and artifacts were verified. Sprint 2 remains active until 6 December.
 
 ## Task 5 — Two sprints — IN PROGRESS
 
-Sprint 1 closed on 29 November 2026 at 18:33 PKT with 6 Done and 3 carried items. Sprint 2 is active for 30 November–6 December 2026 with 8 Done and 6 In Progress. Its closure report and retrospective are clearly labeled drafts.
+Sprint 1 closed on 29 November 2026 at 18:33 PKT with 6 Done and 3 carried items. Sprint 2 is active for 30 November–6 December 2026 with all 14 items Done. Its closure report and retrospective remain drafts until the scheduled end.
 
 ## Task 6 — Bugs, reports and retrospectives — PARTIAL
 

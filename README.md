@@ -2,7 +2,7 @@
 
 **CS4002 Fundamentals of Software Project Management | FAST-NUCES Faisalabad Campus | BCS-9C | Fall 2026**
 
-> **Verified 4 December 2026:** the accepted PHP website is published; all four PRs are merged; final main CI run `47329907779` passed; and QPOS-19, QPOS-23 and QPOS-24 are Done after acceptance. Sprint 1 is closed and Sprint 2 remains active through 6 December at 18:00 PKT.
+> **Verified 4 December 2026:** the accepted PHP website is published; all required PRs are merged; final main CI passes; and Jira QPOS is 33/33 Done after acceptance. Sprint 1 is closed and Sprint 2 remains active through 6 December at 18:00 PKT.
 
 The integrated source is on `main`; see `INTEGRATION_CANDIDATE.md` for the verified integration history.
 

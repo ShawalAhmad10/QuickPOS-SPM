@@ -4,7 +4,7 @@
 **Status at evidence cutoff (4 Dec 2026): ACTIVE — do not close before 6 Dec 2026, 18:00 PKT**
 **Goal:** complete required sections/validation and prove quality through automated tests, CI and evidence-backed review.
 
-Sprint 2 started on 30 November 2026 at 09:40 PKT and is scheduled through 6 December 2026 at 18:00 PKT. QPOS-19, QPOS-23 and QPOS-24 were accepted and moved to Done on 4 December after ordered merges and passing main CI. Sprint 2 remains active.
+Sprint 2 started on 30 November 2026 at 09:40 PKT and is scheduled through 6 December 2026 at 18:00 PKT. All 14 sprint items are Done after acceptance. Sprint 2 remains active and must not close before its scheduled end.
 
 ## Verification-ready stories
 
@@ -18,15 +18,15 @@ Sprint 2 started on 30 November 2026 at 09:40 PKT and is scheduled through 6 Dec
 | QPOS-19 Validation has executable tests | Done | Merged PR #3; 13-case runner; failed-to-fixed CI | Accepted 4 Dec; 13/13 verified on main CI |
 | QPOS-20 GitHub Actions runs quality checks | Done | workflow and passing remote runs | Reconfirm final main CI after authorized merges |
 | QPOS-21 Page is responsive and reliable | Done | 320/375/768/1280/1440 QA and screenshots | Reconfirm required 375/768/1280 views |
-| QPOS-22 Evaluator documentation is accurate | In Progress | requirements matrix, audits and report sources | Complete with PR #1 and final artifacts |
+| QPOS-22 Evaluator documentation is accurate | Done | requirements matrix, audits and report sources | Accepted 4 Dec |
 
 ## Verification-ready supporting tasks
 
 | Issue | Current state | Remaining factual action |
 |---|---|---|
 | QPOS-25 Capture responsive evidence | Done | Preserve existing genuine captures |
-| QPOS-26 Prepare final evidence report | In Progress | Generate and visually verify after PR #1 merge |
-| QPOS-27 Prepare source submission package | In Progress | Build and verify from final main |
+| QPOS-26 Prepare final evidence report | Done | 17-page PDF generated and visually verified |
+| QPOS-27 Prepare source submission package | Done | Clean extraction hash verification, 17/17 lint, 13/13 tests |
 
 ## DRAFT — Sprint 2 closure report
 
