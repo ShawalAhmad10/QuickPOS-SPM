@@ -181,3 +181,8 @@ Do not overwrite previous entries; append new entries after this heading. Keep s
 - Jira acceptance: added merge/CI evidence to QPOS-19, QPOS-23 and QPOS-24 and transitioned all three from In Progress to Done. Sprint 2 remains active through 6 Dec 18:00 PKT.
 - Documentation: reconciled README, Task 1-16 matrix, evidence manifest/draft, technical audit, Sprint 2 report and PDF builder to the observed merge/Jira state. Added six genuine Jira screenshots already captured on 3 Dec. Accepted `public/**` and `src/**` were not changed.
 - Remaining work: publish/review/merge PR #1, verify final main CI, generate and visually verify the final PDF, build and validate the final source ZIP, then complete QPOS-22/QPOS-26/QPOS-27 and parent Epic QPOS-7. Academic risk remains because Owner Self-Review is not independent review evidence.
+
+### 2026-12-04 16:58 PKT — Codex — final main integration
+- PR #1 merged last at commit `50d0992ef29ad08c1184b049e2bbbb424cce99bc`; final main run `47329907779` passed all PHP lint and validation-test steps.
+- Ordered merge sequence is complete: #2 -> #3 -> #4 -> #1. All reviews are labeled Owner Self-Review and remain same-owner `COMMENTED` reviews, not independent approvals.
+- Sprint 2 remains active and was not closed or rescheduled.

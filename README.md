@@ -2,9 +2,9 @@
 
 **CS4002 Fundamentals of Software Project Management | FAST-NUCES Faisalabad Campus | BCS-9C | Fall 2026**
 
-> **Verified 4 December 2026:** the accepted PHP website is published; PRs #2, #3 and #4 are merged; main CI run `47328959331` passed; and QPOS-19, QPOS-23 and QPOS-24 are Done after acceptance. Sprint 1 is closed and Sprint 2 remains active through 6 December at 18:00 PKT. PR #1 contains the final documentation reconciliation.
+> **Verified 4 December 2026:** the accepted PHP website is published; all four PRs are merged; final main CI run `47329907779` passed; and QPOS-19, QPOS-23 and QPOS-24 are Done after acceptance. Sprint 1 is closed and Sprint 2 remains active through 6 December at 18:00 PKT.
 
-The final documentation reconciliation is on `feature/project-documentation`; see `INTEGRATION_CANDIDATE.md`.
+The integrated source is on `main`; see `INTEGRATION_CANDIDATE.md` for the verified integration history.
 
 QuickPOS is a responsive PHP marketing site for a fictional point-of-sale SaaS product. It is not a working POS backend. The project demonstrates the six required page sections, server-side contact validation, automated tests, GitHub Actions, Jira Scrum activity and evidence-backed engineering workflow.
 
@@ -38,7 +38,7 @@ The hardened test runner treats PHP warnings/notices as failures and includes ex
 
 `.github/workflows/ci.yml` runs on `main`, `feature/**`, `bugfix/**` and pull requests to `main`. It uses Ubuntu and PHP 8.3, discovers every tracked PHP file, fails on lint errors and runs the 13-case validation suite.
 
-- Current main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47328959331
+- Final main run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/47329907779
 - Controlled failed run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110283311
 - Corrected passing run: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/45110435088
 - Latest PR #1 push/PR runs: https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/46239056507 and https://github.com/ShawalAhmad10/QuickPOS-SPM/actions/runs/46239062349
@@ -47,7 +47,7 @@ The hardened test runner treats PHP warnings/notices as failures and includes ex
 - PR #3 (QPOS-19): https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/3
 - PR #4 (QPOS-24): https://github.com/ShawalAhmad10/QuickPOS-SPM/pull/4
 
-Owner Self-Reviews record the actual technical findings under `ShawalAhmad10` and explicitly are not independent approvals. PRs #2, #3 and #4 were merged in the required order; PR #1 is the final documentation PR.
+Owner Self-Reviews record the actual technical findings under `ShawalAhmad10` and explicitly are not independent approvals. The four required PRs merged in the required order: **#2 -> #3 -> #4 -> #1**. A supplemental evidence-only PR records the final post-merge facts.
 
 ## Project documents
 
